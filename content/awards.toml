@@ -3,25 +3,25 @@ title = "Awards"
 description = "Honors and awards I have received."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2025"
-content = "Description of the award."
+title = "National Scholarship of Undergraduates"
+subtitle = "Ministry of Education of China"
+date = "2025.09"
+content = "Awarded to top 0.2% of the undergraduate students in Chinese universities for excellent academic performance and overall excellence."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2024"
-content = "Description of the award."
+title = "First Prize, The Honorary Program forum Presentation for Undergraduate Students"
+subtitle = "Xiamen University"
+date = "2025.06"
+content = "Awarded first prize for an oral presentation on research progress in the Honorary Program forum for undergraduate students."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2023"
-content = "Description of the award."
+title = "Scholarship of Dabeinong Weilan"
+subtitle = "Xiamen University"
+date = "2025.04"
+content = "Received the Dabeinong Weilan Scholarship for outstanding academic achievements and contributions to department activities."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2022"
-content = "Description of the award."
+title = "First Prize, National Marine Laboratory Skills Competition for College Students"
+subtitle = "Marine Science Committee, Ministry of Education of China"
+date = "2024.12"
+content = "Awarded first prize in the National Marine Laboratory Skills Competition for College Students, demonstrating exceptional laboratory skills and knowledge in marine science."

@@ -3,7 +3,22 @@ title = "Services"
 description = "Professional services and community involvement."
 
 [[items]]
-title = "Reviewer"
-subtitle = "Journal Name"
-date = "2024"
-content = "Reviewed papers for..."
+title = "Co-president of Marine Science Honorary Program at Xiamen University"
+subtitle = "Chief President"
+date = "2023.9 - Present"
+content = "Leading the Marine Science Honorary Program, organizing events and activities to promote community collaborations and communications."
+
+[[items]]
+title = "Indonesia Research Vessel Open Day Volunteer"
+subtitle = "guide and Interpreter"
+date = "2025.8"
+content = "Independently guiding visitors and interpreting scientific information during the Indonesia Research Vessel Open Day event."
+
+
+[[items]]
+title = "Ocean Open Day Volunteer of Xiamen University"
+subtitle = "Interpreter"
+date = "2023.11"
+content = "Introduced ocean knowledge to visitors during the Ocean Open Day event at Xiamen University."
+
+

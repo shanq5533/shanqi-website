@@ -1,0 +1,24 @@
+type = "card"
+title = "Research"
+description = "Research that I have lead or assisted with."
+
+[[items]]
+title = "Enhanced Rock Weathering"
+subtitle = "Sole Project Leader"
+date = "2023.09 - Present"
+content = " "
+tags = ["Undergraduate", "Honorary Program", "Open Innovation Fund for undergraduate students"]
+
+[[items]]
+title = "Paleoclimate Reconstruction"
+subtitle = "Project Leader"
+date = "2024.07 - Present"
+content = " "
+tags = ["Undergraduate", "National-Level Undergraduate Research Innovation Project"]
+
+[[items]]
+title = "Martian Paleo-shorelines"
+subtitle = "Sole Project Leader"
+date = "2025.02 - 2025.05"
+content = " "
+tags = ["Undergraduate", "UC Berkeley"]

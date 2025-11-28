@@ -1,0 +1,13 @@
+title = "Photo Gallery"
+description = "Some moments from my academic and personal life."
+type = "card"
+
+[[items]]
+title = "Diving License"
+description = "A photo from my diving training."
+image = "diving.jpg"
+
+[[items]]
+title = "Group Photo"
+description = "A picture of the research group I'm at"
+image = "group.jpg"
